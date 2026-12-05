@@ -1,0 +1,65 @@
+{
+  "expo": {
+    "name": "Open Power Keep",
+    "slug": "open-power-keep",
+    "version": "26.05.12",
+    "scheme": "openpowerkeep",
+    "userInterfaceStyle": "automatic",
+    "icon": "./src/images/icon.png",
+    "orientation": "default",
+    "plugins": [
+      "expo-router",
+      [
+        "expo-sqlite",
+        {
+          "enableFTS": true
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./src/images/icon.png",
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff",
+          "imageWidth": 200
+        }
+      ],
+      "expo-asset",
+      "expo-status-bar",
+      "expo-font",
+      "expo-sharing",
+      "expo-secure-store",
+      "expo-updates"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "android": {
+      "package": "com.primedeploy.openpowerkeep",
+      "versionCode": 260512,
+      "adaptiveIcon": {
+        "foregroundImage": "./src/images/icon-adaptive.png",
+        "backgroundColor": "#FFFFFF"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "com.primedeploy.openpowerkeep",
+      "supportsTablet": true
+    },
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "21527940-cf32-478b-8aca-bde7201eab77"
+      }
+    },
+    "runtimeVersion": "1.0.0",
+    "updates": {
+      "url": "https://u.expo.dev/21527940-cf32-478b-8aca-bde7201eab77",
+      "checkAutomatically": "NEVER"
+    }
+  }
+}

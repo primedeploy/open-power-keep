@@ -1,0 +1,39 @@
+node_modules
+out
+dist
+release
+web-build
+.expo
+.DS_Store
+
+# graft's local graph cache — regenerable, not committed (run `graft build`).
+graft/
+
+# env / secrets
+.env
+.env.*
+!.env.example
+
+# TypeScript incremental build cache
+*.tsbuildinfo
+
+# logs
+npm-debug.log*
+*.log
+
+# local sqlite database (userData is outside repo, but guard against accidents)
+*.sqlite
+*.sqlite3
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# editors and local tooling
+.vscode/*
+!.vscode/extensions.json
+.idea
+.mcp.json
+.claude
+.grok
+.serena
